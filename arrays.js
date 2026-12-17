@@ -1,0 +1,51 @@
+// An array stores values in order. Each value has a position called an index, which starts at 0.
+
+//array declaration and initialization
+
+const myArray = [7, 5, 4];
+
+// now we are going to perform multiple tasks from easy to hard level
+//Task no 1
+//Print all Elements one per line
+
+for (let i = 0; i < myArray.length; i++) {
+  console.log(myArray[i]);
+}
+//that was an easy task
+// now lets get started with second task
+// Find the sum of all elements.
+let sum = 0;
+for (let i = 0; i < myArray.length; i++) {
+  sum += myArray[i];
+}
+console.log(sum);
+
+//Third problem
+//Find the largest number in the array
+
+let largestNumber = myArray[0];
+for (let i = 0; i < myArray.length; i++) {
+  if (myArray[i] > largestNumber) {
+    largestNumber = myArray[i];
+  }
+}
+//Forth problem
+//Find the number fo Even numbers in the array
+
+let numOfEvenNums = 0;
+for (let i = 0; i < myArray.length; i++) {
+  if (myArray[i] % 2 == 0) {
+    numOfEvenNums++;
+  }
+}
+// Fifth Problem
+// search for a value and return its index, or -1 if it isn't there.
+
+function findIndex(arr, target) {
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] === target) {
+      return i;
+    }
+  }
+  return -1;
+}
