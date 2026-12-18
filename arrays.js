@@ -83,6 +83,9 @@ function secondLargestNumber(arr) {
   return second === -Infinity ? -1 : second;
 }
 
+//eighth task
+// moving zeros of the array to the end the of the array with out changing the order of the array
+
 function moveZeros(arr) {
   let pos = 0;
   for (let i = 0; i < arr.length; i++) {
