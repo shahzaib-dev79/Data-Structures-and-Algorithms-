@@ -114,3 +114,17 @@ function findingSumNumbers(arr, target) {
   }
   return -1;
 }
+
+//other solution to this problem using Map method
+
+function findingSumNumbersUsingMap(arr, target) {
+  const seen = new Map();
+  for (let i = 0; i < arr.length; i++) {
+    const needed = target - arr[i];
+    if (seen.has(needed)) {
+      return [seen.get(needed), i];
+    }
+    seen.set(arr[i], i);
+  }
+  return -1;
+}
