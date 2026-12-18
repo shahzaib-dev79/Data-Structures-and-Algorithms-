@@ -99,3 +99,18 @@ function moveZeros(arr) {
   }
   return arr;
 }
+
+//ninth problem
+// find two numbers that add up to a target
+
+function findingSumNumbers(arr, target) {
+  for (let i = 0; i < arr.length - 1; i++) {
+    let j = arr[i + 1];
+    for (j = i + 1; j < arr.length; j++) {
+      if (arr[i] + arr[j] == target) {
+        return [i, j];
+      }
+    }
+  }
+  return -1;
+}
