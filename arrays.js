@@ -128,3 +128,18 @@ function findingSumNumbersUsingMap(arr, target) {
   }
   return -1;
 }
+
+//problem no 10
+//find the largest subarray sum
+
+function largestSubArray(arr) {
+  let maxSum = -Infinity;
+  for (let i = 0; i < arr.length; i++) {
+    let currentSum = 0;
+    for (let j = i; j < arr.length; j++) {
+      currentSum += arr[j];
+    }
+    if (currentSum > maxSum) maxSum = currentSum;
+  }
+  return maxSum;
+}
