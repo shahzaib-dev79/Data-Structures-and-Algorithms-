@@ -14,15 +14,9 @@ function charOfString(str) {
 
 function vowelCount(str) {
   let count = 0;
+  const vowels = "aeiou";
   for (let i = 0; i < str.length; i++) {
-    if (
-      str[i] == "a" ||
-      str[i] == "e" ||
-      str[i] == "i" ||
-      str[i] == "o" ||
-      str[i] == "u"
-    )
-      count++;
+    if (vowels.includes(str[i].toLowerCase())) count++;
   }
   return count;
 }
