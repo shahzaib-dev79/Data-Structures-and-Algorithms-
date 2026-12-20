@@ -22,18 +22,10 @@ function vowelCount(str) {
 }
 
 // 3-> reverse the string
-
 function reverseString(str) {
-  let left = 0;
-  let right = str.length - 1;
-  for (let i = 0; i < str.length; i++) {
-    while (right != left) {
-      let temp = str[left];
-      str[left] = str[i];
-      str[right] = temp;
-
-      left++;
-      right--;
-    }
+  let result = "";
+  for (let i = str.length - 1; i >= 0; i--) {
+    result += str[i];
   }
+  return result;
 }
