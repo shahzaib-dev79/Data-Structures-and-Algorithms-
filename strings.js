@@ -63,3 +63,18 @@ function checkAnagram(str1, str2) {
 }
 
 console.log(checkAnagram("aannss", "ssaanwsn"));
+
+//6-> get the first non repeating character of the string
+
+function nonRepeatingChar(str) {
+  const count = new Map();
+  for (let i = 0; i < str.length; i++) {
+    count.set(str[i], (count.get(str[i]) || 0) + 1);
+  }
+  for (const [letter, n] of count) {
+    if (n === 1) {
+      return letter;
+    }
+  }
+  return null;
+}
