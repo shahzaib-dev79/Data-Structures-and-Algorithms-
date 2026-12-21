@@ -78,3 +78,4 @@ function nonRepeatingChar(str) {
   }
   return null;
 }
+console.log(nonRepeatingChar("aakltbsa"));
