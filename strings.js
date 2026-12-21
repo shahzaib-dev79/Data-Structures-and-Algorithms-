@@ -84,7 +84,7 @@ console.log(nonRepeatingChar("aakltbsa"));
 
 function mostFrequentChar(str) {
   const count = new Map();
-  let bestCount = { num, val };
+  let bestCount = { num: 0, val: null };
   for (let i = 0; i < str.length; i++) {
     count.set(str[i], (count.get(str[i]) || 0) + 1);
   }
@@ -96,4 +96,4 @@ function mostFrequentChar(str) {
   }
   return bestCount.val;
 }
-console.log(nonRepeatingChar("aakltbsa"));
+console.log(mostFrequentChar("aakltasd"));
