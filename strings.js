@@ -45,3 +45,21 @@ function palindromeCheck(str) {
 }
 
 console.log(palindromeCheck("bbobb"));
+
+//5-> Check if two stringsa re anagram
+function checkAnagram(str1, str2) {
+  if (str1.length != str2.length) return false;
+  temp1 = new Map();
+  temp2 = new Map();
+
+  for (let i = 0; i < str1.length; i++) {
+    temp1.set(str1[i], (temp1.get(str1[i]) || 0) + 1);
+    temp2.set(str2[i], (temp2.get(str2[i]) || 0) + 1);
+  }
+  for (const [letter, n] of temp1) {
+    if (temp2.get(letter) !== n) return false;
+  }
+  return true;
+}
+
+console.log(checkAnagram("aannss", "ssaanwsn"));
