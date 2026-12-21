@@ -79,3 +79,21 @@ function nonRepeatingChar(str) {
   return null;
 }
 console.log(nonRepeatingChar("aakltbsa"));
+
+//7-> get the most frequent number in the string
+
+function mostFrequentChar(str) {
+  const count = new Map();
+  let bestCount = { num, val };
+  for (let i = 0; i < str.length; i++) {
+    count.set(str[i], (count.get(str[i]) || 0) + 1);
+  }
+  for (const [letter, n] of count) {
+    if (n > bestCount.num) {
+      bestCount.num = n;
+      bestCount.val = letter;
+    }
+  }
+  return bestCount.val;
+}
+console.log(nonRepeatingChar("aakltbsa"));
