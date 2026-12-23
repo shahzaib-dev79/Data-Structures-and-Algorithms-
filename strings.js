@@ -97,3 +97,12 @@ function mostFrequentChar(str) {
   return bestCount.val;
 }
 console.log(mostFrequentChar("aakltasd"));
+
+//8-> longest substring without repeating the character
+function nonRepeatingSubString(str) {
+  const left = 0;
+  const right = 0;
+  const temp = new Map();
+
+  for (let i = 0; i < str.length; i++) {}
+}
