@@ -44,7 +44,7 @@ function palindromeCheck(str) {
   return true;
 }
 
-console.log(palindromeCheck("bbobb"));
+// console.log(palindromeCheck("bbobb"));
 
 //5-> Check if two stringsa re anagram
 function checkAnagram(str1, str2) {
@@ -62,7 +62,7 @@ function checkAnagram(str1, str2) {
   return true;
 }
 
-console.log(checkAnagram("aannss", "ssaanwsn"));
+// console.log(checkAnagram("aannss", "ssaanwsn"));
 
 //6-> get the first non repeating character of the string
 
@@ -78,7 +78,7 @@ function nonRepeatingChar(str) {
   }
   return null;
 }
-console.log(nonRepeatingChar("aakltbsa"));
+// console.log(nonRepeatingChar("aakltbsa"));
 
 //7-> get the most frequent number in the string
 
@@ -96,13 +96,20 @@ function mostFrequentChar(str) {
   }
   return bestCount.val;
 }
-console.log(mostFrequentChar("aakltasd"));
+// console.log(mostFrequentChar("aakltasd"));
 
 //8-> longest substring without repeating the character
 function nonRepeatingSubString(str) {
   const left = 0;
-  const right = 0;
+  const maxLength = 0;
   const temp = new Map();
 
-  for (let i = 0; i < str.length; i++) {}
+  for (let right = 0; right < str.length; right++) {
+    while (temp.has(str[right])) {
+      temp.delete(str[left]);
+      left++;
+    }
+    temp.add(str[right]);
+    maxLength = Math.max(maxLength, right - left + 1);
+  }
 }
