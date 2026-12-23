@@ -100,9 +100,9 @@ function mostFrequentChar(str) {
 
 //8-> longest substring without repeating the character
 function nonRepeatingSubString(str) {
-  const left = 0;
-  const maxLength = 0;
-  const temp = new Map();
+  let left = 0;
+  let maxLength = 0;
+  const temp = new Set();
 
   for (let right = 0; right < str.length; right++) {
     while (temp.has(str[right])) {
@@ -112,4 +112,7 @@ function nonRepeatingSubString(str) {
     temp.add(str[right]);
     maxLength = Math.max(maxLength, right - left + 1);
   }
+  return maxLength;
 }
+
+console.log(nonRepeatingSubString("Hellothis"));
