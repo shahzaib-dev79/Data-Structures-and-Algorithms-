@@ -136,3 +136,29 @@ function isValid(str) {
 
   return stack.length === 0;
 }
+
+//10 ->find the longest palindrome
+function longestPalindrome(str) {
+  let start = 0;
+  let maxLen = 0;
+
+  function expand(left, right) {
+    while (left >= 0 && right < str.length && str[left] === str[right]) {
+      left--;
+      right++;
+    }
+    // the loop overshoots by one step on each side
+    const len = right - left - 1;
+    if (len > maxLen) {
+      maxLen = len;
+      start = left + 1;
+    }
+  }
+
+  for (let i = 0; i < str.length; i++) {
+    expand(i, i); // odd length, e.g. "aba"
+    expand(i, i + 1); // even length, e.g. "abba"
+  }
+
+  return str.slice(start, start + maxLen);
+}
