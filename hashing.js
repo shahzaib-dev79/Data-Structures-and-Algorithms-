@@ -9,7 +9,7 @@ function containsDublication(arr) {
   }
   return false;
 }
-// console.log(containsDublication([1, 2, 3, 4, 5, 1]));
+// console.log(containsDublication([1, 2, 3, 4, 5, 1])); //true
 
 function removeDuplicates(arr) {
   const temp = new Map();
@@ -20,3 +20,4 @@ function removeDuplicates(arr) {
   }
   return [...temp.keys()];
 }
+// console.log(removeDuplicates([1, 2, 3, 1, 2, 4, 6, 5, 4, 1, 3, 5, 6]));
