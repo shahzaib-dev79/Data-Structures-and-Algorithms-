@@ -22,6 +22,7 @@ function removeDuplicates(arr) {
 }
 // console.log(removeDuplicates([1, 2, 3, 1, 2, 4, 6, 5, 4, 1, 3, 5, 6]));
 
+// 3-> get the frequencies of the values in array
 function countFrequencies(arr) {
   const count = new Map();
   for (let i = 0; i < arr.length; i++) {
@@ -29,4 +30,20 @@ function countFrequencies(arr) {
   }
   return count;
 }
-console.log(countFrequencies([1, 2, 1, 2, 1, 4, 1, 5, 4, 5, 6, 2, 6]));
+// console.log(countFrequencies([1, 2, 1, 2, 1, 4, 1, 5, 4, 5, 6, 2, 6]));
+
+// 4-> find the intersection of two arrays
+function intersection(arr1, arr2) {
+  const result = new Set();
+  const temp1 = new Set();
+  for (let i = 0; i < arr1.length; i++) {
+    temp1.add(arr1[i]);
+  }
+  for (let i = 0; i < arr2.length; i++) {
+    if (temp1.has(arr2[i])) {
+      result.add(arr2[i]);
+    }
+  }
+  return [...result];
+}
+console.log(intersection([1, 2, 3, 4, 1, 2], [1, 2, 4, 5, 1]));
