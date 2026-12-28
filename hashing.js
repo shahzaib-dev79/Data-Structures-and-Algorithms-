@@ -46,4 +46,4 @@ function intersection(arr1, arr2) {
   }
   return [...result];
 }
-console.log(intersection([1, 2, 3, 4, 1, 2], [1, 2, 4, 5, 1]));
+// console.log(intersection([1, 2, 3, 4, 1, 2], [1, 2, 4, 5, 1]));
