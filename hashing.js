@@ -18,6 +18,15 @@ function removeDuplicates(arr) {
       temp.set(arr[i], i);
     }
   }
-  return [...temp.keys()];
+  return ([...temp.keys()], temp);
 }
 // console.log(removeDuplicates([1, 2, 3, 1, 2, 4, 6, 5, 4, 1, 3, 5, 6]));
+
+function countFrequencies(arr) {
+  const count = new Map();
+  for (let i = 0; i < arr.length; i++) {
+    count.set(arr[i], (count.get(arr[i]) || 0) + 1);
+  }
+  return count;
+}
+console.log(countFrequencies([1, 2, 1, 2, 1, 4, 1, 5, 4, 5, 6, 2, 6]));
