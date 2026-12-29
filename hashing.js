@@ -74,4 +74,4 @@ function majorityElement(arr) {
     }
   }
 }
-console.log(majorityElement([1, 2, 1, 2, 1, 2, 1, 2, 1]));
+// console.log(majorityElement([1, 2, 1, 2, 1, 2, 1, 2, 1]));
