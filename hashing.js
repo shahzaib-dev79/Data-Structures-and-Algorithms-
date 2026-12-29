@@ -47,3 +47,31 @@ function intersection(arr1, arr2) {
   return [...result];
 }
 // console.log(intersection([1, 2, 3, 4, 1, 2], [1, 2, 4, 5, 1]));
+
+// 5-> find the first repeater element
+
+function firstRepeater(arr) {
+  temp = new Map();
+  for (let i = 0; i < arr.length; i++) {
+    if (temp.has(arr[i])) {
+      return arr[i];
+    }
+    temp.set(arr[i], i);
+  }
+  return null;
+}
+// console.log(firstRepeater([6, 3, 4, 1, 2]));
+
+//6-> Find the value that appears more than n/2 times. It's guaranteed to exist.
+function majorityElement(arr) {
+  temp = new Map();
+  for (let i = 0; i < arr.length; i++) {
+    temp.set(arr[i], (temp.get(arr[i]) || 0) + 1);
+  }
+  for (const [value, n] of temp) {
+    if (n > arr.length / 2) {
+      return value;
+    }
+  }
+}
+console.log(majorityElement([1, 2, 1, 2, 1, 2, 1, 2, 1]));
